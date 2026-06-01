@@ -1,4 +1,4 @@
-# Hệ Thống Quản Lý Đoàn Viên - ĐH Đồng Tháp
+# Hệ Thống Quản Lý Đoàn Viên - ĐH Đồng Tháp: https://duckxyz06.github.io/YUM.V2/
 
 ## 🚀 Cách chạy
 
